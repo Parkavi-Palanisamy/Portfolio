@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parkavi P | Aspiring Python Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css?v=2" />
+</head>
+<body>
+  <!-- Ambient Purple Background Glows -->
+  <div class="ambient-glow glow-top-right"></div>
+  <div class="ambient-glow glow-left"></div>
+  <div class="ambient-glow glow-bottom"></div>
+
+  <!-- Floating Glass Pill Navbar -->
+  <header class="navbar-shell">
+    <nav class="navbar">
+      <a href="#home" class="brand">
+        <span class="brand-badge">P</span>
+        <span class="brand-meta">
+          <span class="brand-name">PARKAVI P</span>
+          <span class="brand-role">Aspiring Python Developer</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="#contact" class="btn btn-nav">Let's Talk <span>&#8599;</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section id="home" class="hero reveal visible">
+      <div class="hero-copy">
+        <span class="eyebrow">HELLO, I'M</span>
+        <h1 class="hero-title">PARKAVI P</h1>
+        <h2 class="hero-subtitle">Aspiring Python Developer</h2>
+        <p class="hero-desc">
+          To build a professional career by working with motivational and dedication people in a very competitive and structured organisational environment.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View My Work <span>&#8599;</span></a>
+          <a href="#contact" class="btn btn-glass">Contact Me</a>
+        </div>
+
+        <div class="hero-connect">
+          <span class="connect-label">Connect:</span>
+          <div class="connect-chips">
+            <a href="https://github.com/Parkavi-Palanisamy" target="_blank" rel="noopener noreferrer" class="chip">GitHub &#8599;</a>
+            <a href="https://linkedin.com/in/parkavi-palanisamy" target="_blank" rel="noopener noreferrer" class="chip">LinkedIn &#8599;</a>
+            <a href="mailto:palanikavi120705@gmail.com" class="chip">Email</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Frosted Glass Tilted Hero Card -->
+      <div class="hero-stage">
+        <div class="hero-card-tilted">
+          <!-- Sparkles -->
+          <span class="sparkle s-1">&#10022;</span>
+          <span class="sparkle s-2">&#10022;</span>
+          <span class="sparkle s-3">&#10022;</span>
+
+          <!-- Decorative faint code lines behind -->
+          <div class="code-deco code-left">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="code-deco code-right">
+            <span></span><span></span><span></span>
+          </div>
+
+          <div class="monogram-box">
+            <span>P</span>
+          </div>
+          <h3 class="card-name">Parkavi P</h3>
+          <p class="card-loc">&#128205; Thottiyam</p>
+
+          <!-- Subtle glowing curve inside card -->
+          <svg class="mini-graph" viewBox="0 0 220 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6C3BDB" stop-opacity="0.3"/>
+                <stop offset="0.6" stop-color="#8B5CF6"/>
+                <stop offset="1" stop-color="#C4B5FD"/>
+              </linearGradient>
+            </defs>
+            <path d="M6 52C38 46 58 18 90 30C122 42 146 22 178 24C194 25 204 14 214 8" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="214" cy="8" r="4.5" fill="#C4B5FD"/>
+          </svg>
+
+          <!-- Floating Badges -->
+          <div class="float-badge badge-top">
+            <span class="badge-num">86%</span>
+            <span class="badge-txt">MCA Sem 1</span>
+          </div>
+
+          <div class="float-badge badge-bottom">
+            <span class="badge-num">2</span>
+            <span class="badge-txt">Internships</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FEATURED WORK</span>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+        <a href="https://github.com/Parkavi-Palanisamy" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">GitHub &#8599;</a>
+      </div>
+
+      <div class="grid-2">
+        <article class="glass-panel project-card">
+          <div class="project-body">
+            <h3>Online Job Portal</h3>
+            <p>
+              Developed an Online Job Portal with user authentication, job search, job posting, and database management features.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Web</span>
+              <span class="tag">Database</span>
+            </div>
+          </div>
+          <div class="project-mockup">
+            <div class="mock-head"><span></span><span></span><span></span></div>
+            <div class="mock-line w-70"></div>
+            <div class="mock-line w-45"></div>
+            <div class="mock-cards">
+              <div></div><div></div><div></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-panel project-card">
+          <div class="project-body">
+            <h3>Chatbot for Guiding Students</h3>
+            <p>
+              Built an AI-based admission guidance chatbot using Python, NLP, and automation to assist students throughout the admission process.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">NLP</span>
+              <span class="tag">AI</span>
+            </div>
+          </div>
+          <div class="project-mockup chat-preview">
+            <div class="bubble left"></div>
+            <div class="bubble right"></div>
+            <div class="bubble left short"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About / Profile -->
+    <section id="about" class="section reveal">
+      <span class="eyebrow">ABOUT ME</span>
+      <div class="about-layout">
+        <div class="glass-panel about-card">
+          <h2 class="section-title sm-mb">Profile</h2>
+          <p class="muted">
+            To build a professional career by working with motivational and dedication people in a very competitive and structured organisational environment.
+          </p>
+        </div>
+        <div class="stats-grid">
+          <div class="glass-panel stat-card">
+            <span class="stat-val">86%</span>
+            <span class="stat-lbl">MCA Sem 1</span>
+          </div>
+          <div class="glass-panel stat-card">
+            <span class="stat-val">2</span>
+            <span class="stat-lbl">Internships</span>
+          </div>
+          <div class="glass-panel stat-card">
+            <span class="stat-val">2</span>
+            <span class="stat-lbl">Projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internships -->
+    <section id="internships" class="section reveal">
+      <span class="eyebrow">EXPERIENCE</span>
+      <h2 class="section-title">Internships</h2>
+
+      <div class="grid-2">
+        <article class="glass-panel info-card">
+          <div class="info-top">
+            <div class="icon-square">Py</div>
+            <span class="date-pill">Dec 2025 - Mar 2026</span>
+          </div>
+          <h3>Python Intern</h3>
+          <p class="muted">FrontierWox Tech Private Limited, Tiruchirapalli</p>
+        </article>
+
+        <article class="glass-panel info-card">
+          <div class="info-top">
+            <div class="icon-square">IoT</div>
+            <span class="date-pill">June 2024</span>
+          </div>
+          <h3>IOT Intern</h3>
+          <p class="muted">Indian Info Tech, Namakkal</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section reveal">
+      <span class="eyebrow">TOOLS &amp; TECHNOLOGIES</span>
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-row">
+        <div class="glass-panel skill-pill">
+          <span class="skill-icon">Py</span>
+          <span>Python</span>
+        </div>
+        <div class="glass-panel skill-pill">
+          <span class="skill-icon">BI</span>
+          <span>Power Bi</span>
+        </div>
+        <div class="glass-panel skill-pill">
+          <span class="skill-icon">&lt;/&gt;</span>
+          <span>Html</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section reveal">
+      <span class="eyebrow">ACADEMICS</span>
+      <h2 class="section-title">Education</h2>
+
+      <div class="grid-4">
+        <article class="glass-panel edu-card">
+          <span class="edu-year">2025 - 2027</span>
+          <h3>Master of Computer Applications</h3>
+          <p class="muted">Shrimati Indira Gandhi College, Tiruchirappali</p>
+          <span class="score-pill">Semester 1: 86%</span>
+        </article>
+
+        <article class="glass-panel edu-card">
+          <span class="edu-year">2022 - 2025</span>
+          <h3>B.Sc Computer Science</h3>
+          <p class="muted">N.K.R. Govt. Arts College For women's, Namakkal</p>
+          <span class="score-pill">73%</span>
+        </article>
+
+        <article class="glass-panel edu-card">
+          <span class="edu-year">2022</span>
+          <h3>HSC</h3>
+          <p class="muted">Mullai Higher secondary school, Thottiyam</p>
+          <span class="score-pill">77%</span>
+        </article>
+
+        <article class="glass-panel edu-card">
+          <span class="edu-year">2020</span>
+          <h3>SSLC</h3>
+          <p class="muted">St. Mary's High school, Thottiyam</p>
+          <span class="score-pill">86%</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates" class="section reveal">
+      <span class="eyebrow">CERTIFICATIONS</span>
+      <h2 class="section-title">Certificates</h2>
+
+      <div class="grid-3">
+        <article class="glass-panel cert-card">
+          <h3>Typewriting</h3>
+          <p class="cert-grade">Senior Grade</p>
+          <p class="muted">Tamil &amp; English (45WPM)</p>
+        </article>
+
+        <article class="glass-panel cert-card">
+          <h3>Shorthand</h3>
+          <p class="cert-grade">Senior Grade</p>
+          <p class="muted">Tamil (90WPM) &bull; English (120WPM)</p>
+        </article>
+
+        <article class="glass-panel cert-card">
+          <h3>Computer on Office Automation</h3>
+          <p class="cert-grade">Intermediate level</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal">
+      <div class="contact-layout">
+        <div>
+          <span class="eyebrow">LET'S CONNECT</span>
+          <h2 class="section-title sm-mb">Get in touch</h2>
+          <p class="muted contact-intro">Feel free to send a message or reach out directly.</p>
+
+          <ul class="contact-details">
+            <li><span class="c-badge">@</span> <a href="mailto:palanikavi120705@gmail.com">palanikavi120705@gmail.com</a></li>
+            <li><span class="c-badge">&#9742;</span> <a href="tel:+918098113400">+91 8098113400</a></li>
+            <li><span class="c-badge">&#128205;</span> <span>Thottiyam</span></li>
+            <li><span class="c-badge">in</span> <a href="https://linkedin.com/in/parkavi-palanisamy" target="_blank" rel="noopener noreferrer">linkedin.com/in/parkavi-palanisamy</a></li>
+            <li><span class="c-badge">&#8599;</span> <a href="https://github.com/Parkavi-Palanisamy" target="_blank" rel="noopener noreferrer">github.com/Parkavi-Palanisamy</a></li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="glass-panel contact-form">
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input id="name" type="text" placeholder="Your Name" required />
+            </div>
+            <div class="field">
+              <label for="email">Your Email</label>
+              <input id="email" type="email" placeholder="Your Email" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" type="text" placeholder="Subject" required />
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+
+          <button type="submit" id="submitBtn" class="btn btn-primary btn-full">Send Message &#8599;</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 PARKAVI P. All rights reserved.</p>
+  </footer>
+
+  <script src="/static/script.js?v=2"></script>
+</body>
+</html>
